@@ -1,2 +1,2 @@
 # gcp-devops
-### this is a repo for new GCP project
+# this is a repo for new GCP project
